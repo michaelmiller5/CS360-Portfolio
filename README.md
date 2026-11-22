@@ -25,3 +25,10 @@ The part that took the most problem-solving was making the inventory grid, the q
 ## Strongest Component
 
 The component I am most proud of is the database layer. Getting the SQLite database to handle user accounts and full create, read, update, and delete operations on the inventory, while staying persistent across app restarts, is what turned a set of static screens into a working app. It best demonstrates my ability to connect a user interface to real, lasting data, which is a skill that carries directly into the database and data analytics work I want to do.
+
+
+## Copyright
+
+Copyright (c) 2026 Michael Miller. All rights reserved.
+
+This code is shared publicly for portfolio review only. No license is granted to copy, modify, or redistribute it.
