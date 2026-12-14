@@ -1,0 +1,49 @@
+<resources>
+    <string name="app_name">InventoryAppMiller</string>
+
+    <!-- Screen text -->
+    <string name="title_login">Inventory Login</string>
+    <string name="title_inventory">Inventory</string>
+    <string name="title_add_item">Add Item</string>
+    <string name="hint_username">Username</string>
+    <string name="hint_password">Password</string>
+    <string name="hint_item_name">Item name</string>
+    <string name="hint_quantity">Quantity</string>
+    <string name="hint_alert_number">Phone number for alerts</string>
+    <string name="header_item">Item</string>
+    <string name="header_quantity">Quantity</string>
+    <string name="action_log_in">Log In</string>
+    <string name="action_create_account">Create Account</string>
+    <string name="action_add_item">Add Item</string>
+    <string name="action_alert_number">Alert Number</string>
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_increase">+</string>
+    <string name="action_decrease">-</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_delete_title">Delete item?</string>
+    <string name="dialog_delete_message">Remove %1$s from inventory? This cannot be undone.</string>
+    <string name="dialog_alert_number_title">Low-stock alert number</string>
+
+    <!-- Messages -->
+    <string name="msg_login_failed">Invalid login. Try again or create an account.</string>
+    <string name="msg_account_created">Account created. You can now log in.</string>
+    <string name="msg_username_taken">That username already exists.</string>
+    <string name="msg_account_failed">Could not create the account. Try again.</string>
+    <string name="msg_unexpected_error">Something went wrong. Try again.</string>
+    <string name="msg_item_added">Item added.</string>
+    <string name="msg_add_failed">Could not save the item. Try again.</string>
+    <string name="msg_load_failed">Could not load the inventory.</string>
+    <string name="msg_update_failed">Could not update the quantity.</string>
+    <string name="msg_delete_failed">Could not delete the item.</string>
+    <string name="msg_quantity_max">That item is already at the maximum quantity.</string>
+    <string name="msg_sms_enabled">SMS alerts enabled.</string>
+    <string name="msg_sms_disabled">SMS alerts off. The app will still work.</string>
+    <string name="msg_no_alert_number">Item is out of stock. Set an alert number to get SMS alerts.</string>
+    <string name="msg_sms_sent">Low-stock alert sent for %1$s.</string>
+    <string name="msg_sms_failed">Could not send SMS.</string>
+    <string name="msg_alert_number_saved">Alert number saved.</string>
+    <string name="sms_low_stock">Low inventory alert: %1$s has reached zero.</string>
+</resources>

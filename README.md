@@ -2,6 +2,27 @@
 
 An Android inventory tracking app built in Java for CS 360 (Mobile Architecture and Programming). The app lets warehouse staff log in, track items in a live grid, add and remove items, adjust quantities, and receive a text alert when an item runs out of stock.
 
+
+## CS 499 Capstone Enhancement: Software Design and Engineering
+
+This app is the software design and engineering artifact in my [CS 499 ePortfolio](https://michaelmiller5.github.io/). The full narrative is on the [Software Design and Engineering page](https://michaelmiller5.github.io/software-design.html).
+
+| Folder | Contents |
+|---|---|
+| [`Original/InventoryAppMiller`](Original/InventoryAppMiller) | The app as submitted in CS 360, before enhancement |
+| [`Enhanced/InventoryAppMiller`](Enhanced/InventoryAppMiller) | The enhanced app |
+
+**What changed in the enhanced version**
+
+- **Layered architecture:** Activities only handle the screen; `LoginViewModel`, `InventoryViewModel`, and `AddItemViewModel` hold screen logic with LiveData; `UserRepository` and `InventoryRepository` are the only classes that touch the database. Code is organized into `data`, `security`, `ui`, and `util` packages.
+- **Secure authentication:** passwords are stored as salted PBKDF2 (HMAC SHA-256) hashes and verified with a constant-time comparison. Database version 2 includes a non-destructive migration that hashes existing accounts instead of dropping tables.
+- **Input validation:** an `InputValidator` class rejects blank or overlong names, non-numeric or out-of-range quantities, and weak new-account credentials instead of crashing.
+- **Reliability:** every database write is checked before success is reported, cursors are closed with try-with-resources, deletes ask for confirmation, and database and hashing work runs off the main thread.
+- **Configuration:** the low-stock SMS number is set in the app (Alert Number button) instead of hardcoded.
+- **Testing:** 18 JUnit tests cover password hashing and every validation rule.
+
+**Build and test:** open `Enhanced/InventoryAppMiller` in Android Studio, let Gradle sync, and run on an emulator. To run the unit tests, right-click the `app/src/test` folder and choose Run Tests. In the app, tap Alert Number and enter `5556` to send low-stock alerts to the emulator.
+
 ## About the Project
 
 The goal of this app was to give small businesses and warehouse teams a simple, reliable way to see what is in stock and to catch when something runs out before it becomes a problem. The core user need was straightforward: know what is on hand and get warned before a shelf goes empty, without needing a heavy enterprise system to do it. To meet that need, the app required a secure login, a persistent database to hold user accounts and inventory, a grid to display every item, controls to add, remove, and change items, and a notification that fires when an item reaches zero.
